@@ -2,12 +2,6 @@
   {
     "source": "esp8266-bridge",
     "ssid": "Home",
-    "uptime_ms": 756887317,
-    "received_at": "2026-12-09T01:33:26.666Z"
-  },
-  {
-    "source": "esp8266-bridge",
-    "ssid": "Home",
     "uptime_ms": 756917318,
     "received_at": "2026-12-09T01:33:56.692Z"
   },
@@ -1198,5 +1192,11 @@
     "ssid": "Home",
     "uptime_ms": 762859669,
     "received_at": "2026-12-09T03:12:59.029Z"
+  },
+  {
+    "source": "esp8266-bridge",
+    "ssid": "Home",
+    "uptime_ms": 762889680,
+    "received_at": "2026-12-09T03:13:29.045Z"
   }
 ]
